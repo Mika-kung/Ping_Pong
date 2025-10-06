@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pong Game (With Buttons)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="menu" id="menu">
+    <h1>PONG GAME</h1>
+    <p>เลือกความยากของบอท:</p>
+    <button onclick="startGame('easy')">ง่าย</button>
+    <button onclick="startGame('medium')">ปานกลาง</button>
+    <button onclick="startGame('hard')">ยาก</button>
+  </div>
+
+  <div class="controls" id="controls" style="display:none;">
+    <button id="upBtn">⬆️ ขึ้น</button>
+    <button id="downBtn">⬇️ ลง</button>
+    <button id="restartBtn">🔄 เริ่มใหม่</button>
+    <button id="homeBtn">🏠 หน้าหลัก</button>
+  </div>
+
+  <canvas id="pong" width="800" height="500" style="display:none;"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
